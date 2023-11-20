@@ -69,9 +69,7 @@ logging {
 ### fichier named.conf dans le soa
 `options {
         directory "/var/cache/bind";
-
         allow-recursion {none;};
-    
     recursion no;
 
     allow-query {
