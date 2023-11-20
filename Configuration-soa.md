@@ -1,5 +1,6 @@
 ### fichier named.conf dans le résolveur
-`options {
+`
+options {
         directory "/var/cache/bind";
 
         allow-recursion {
@@ -62,7 +63,8 @@ logging {
         category queries {
             "query";
         };
-};`
+};
+`
 
 ### fichier named.conf dans le soa
 `options {
