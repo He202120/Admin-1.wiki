@@ -1,5 +1,5 @@
 ### fichier named.conf dans le résolveur
-`
+
 options {
         directory "/var/cache/bind";
 
@@ -64,7 +64,7 @@ logging {
             "query";
         };
 };
-`
+
 
 ### fichier named.conf dans le soa
 `options {
