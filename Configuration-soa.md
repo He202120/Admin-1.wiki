@@ -1,5 +1,5 @@
 ### fichier named.conf dans le résolveur
-``
+
 options {
         directory "/var/cache/bind";
 
@@ -64,10 +64,9 @@ logging {
             "query";
         };
 };
-``
 
 ### fichier named.conf dans le soa
-`options {
+options {
         directory "/var/cache/bind";
         allow-recursion {none;};
     recursion no;
@@ -130,7 +129,7 @@ logging {
 };
 
 ### fichier woodytoys.lab.zone pour le soa
-`$TTL 86400
+$TTL 86400
 @   IN  SOA soa.woodytoys.lab. admin.woodytoys.lab. (
                2023112001 ; Serial
                3600       ; Refresh
@@ -146,14 +145,14 @@ soa             IN  A   192.168.0.2
 resolv          IN  A   192.168.0.1
 dhcp            IN  A   192.168.0.3
 www             IN  A   192.168.0.4
-mail            IN  A   192.168.0.5`
+mail            IN  A   192.168.0.5
 
 ### Utilisez les commandes suivantes pour vérifier la validité des configurations sur le soa
-`named-checkconf /etc/bind/votre/named.conf
-named-checkzone woodytoys.lab /etc/bind/woodytoys.lab.zone`
+named-checkconf /etc/bind/votre/named.conf
+named-checkzone woodytoys.lab /etc/bind/woodytoys.lab.zone
 
 ### Pour démarrer le soa
-`named -c /etc/bind/named.conf -g &`
+named -c /etc/bind/named.conf -g &
 
 ### Pour tester aller sur le resolveur et faire 
-`dig soa woodytoys.lab [ip du soa]`
+dig soa woodytoys.lab [ip du soa]
