@@ -1,10 +1,5 @@
 ## Configuration de apache
 ## Modifier le fichier /etc/apache2/apache2.conf par ceci
-* Faire en sorte que si aucun fichier n'est spécifié dans l'URL, le serveur renvoie le fichier index.html par défaut.  Cela permettra au client d'obtenir une page web lorsqu'il navigue directement sur http://www.woodytoys.lab.   (astuce : Si la directive est refusée, vous devrez problement charger le module dir : "a2enmod dir").  
-* Modifier le répertoire de stockage des documents web ("DocumentRoot") pour que le nouveau répertoire soit /home/user/html.  Pour tester : N'oubliez pas de créer le répertoire en question et d'y ajouter un fichier html! 
-* Spécifiez une adresse email pour l’administrateur (par ex. la vôtre)
-* Indiquer que les fichiers envoyés par défaut pour chaque répertoire sont les fichiers test.html au lieu de index.html
-* Le serveur ne doit accepter de requêtes que de la part du directeur
 Le serveur écoute sur les ports 80 et 8080
 ```
 Listen 80
@@ -37,6 +32,11 @@ Il va stocker toutes les connections qu'il y a eut avec le site. Exemple d'une c
 GET - protocol pour recevoir la page  
 200 - code voulant dire que la page repond correctement  
 ## Fichier de configuration en fonction des demandes
+* Faire en sorte que si aucun fichier n'est spécifié dans l'URL, le serveur renvoie le fichier index.html par défaut.  Cela permettra au client d'obtenir une page web lorsqu'il navigue directement sur http://www.woodytoys.lab.   (astuce : Si la directive est refusée, vous devrez problement charger le module dir : "a2enmod dir").  
+* Modifier le répertoire de stockage des documents web ("DocumentRoot") pour que le nouveau répertoire soit /home/user/html.  Pour tester : N'oubliez pas de créer le répertoire en question et d'y ajouter un fichier html! 
+* Spécifiez une adresse email pour l’administrateur (par ex. la vôtre)
+* Indiquer que les fichiers envoyés par défaut pour chaque répertoire sont les fichiers test.html au lieu de index.html
+* Le serveur ne doit accepter de requêtes que de la part du directeur
 ```# Fichier principal de configuration d'Apache2
 
 # Global configuration
