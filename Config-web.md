@@ -77,7 +77,7 @@ Le fichier se trouve dans /etc/apache2/envvars et les lignes ressembles à cela
 `export APACHE_RUN_GROUP=www-data`
 ## A quel endroit spécifie-t'on le port à utiliser en cas d'activation de SSL? 
 Le fichier se trouve dans /etc/apache2/ports.conf et ressemble à cela  
-``<IfModule ssl_module> \n
+``<IfModule ssl_module>  
 	Listen 443
 </IfModule>
 ``
