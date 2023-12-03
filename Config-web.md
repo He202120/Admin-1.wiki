@@ -23,3 +23,7 @@ On trouvera le fichier qui est appeler par defaut dans `/etc/apache2/sites-enabl
 Il existe en réalité deux fichiers pour stocker les sites l'un stock les sites actif et l'autre les sites disponnible
 ## Gestion des erreurs
 On va retrouver les erreurs dans `/var/log/apache2`
+### Pour le fichier access.log
+Il va stocker toutes les connections qu'il y a eut avec le site. Exemple d'une connection :  
+``192.168.0.34 - - [03/Dec/2023:11:27:26 +0000] "GET / HTTP/1.1" 200 3477 "-" "Links (2.20.2; Linux 5.4.0-148-generic x86_64; GNU C 9.2.1; text)"
+``
