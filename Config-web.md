@@ -73,8 +73,10 @@ Le fichier se trouve dans /etc/apache2/ports.conf
 Le fichier se trouve dans /etc/apache2/mods-enabled
 ## Qui est l'utilisateur unix utilisé par Apache, et à quel endroit est-il configuré? 
 Le fichier se trouve dans /etc/apache2/envvars et les lignes ressembles à cela  
-`export APACHE_RUN_USER=www-data`  
-`export APACHE_RUN_GROUP=www-data`
+```
+export APACHE_RUN_USER=www-data 
+export APACHE_RUN_GROUP=www-data
+```
 ## A quel endroit spécifie-t'on le port à utiliser en cas d'activation de SSL? 
 Le fichier se trouve dans /etc/apache2/ports.conf et ressemble à cela  
 ```
