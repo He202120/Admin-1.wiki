@@ -65,7 +65,7 @@ Listen 8080
 # IncludeOptional sites-enabled/*.conf
 ```
 ## Pour lancer la config
-`apache2ctl start`
+```apache2ctl start```
 # Question dans le tp 
 ## Dans quel fichier est défini le port sur lequel Apache doit écouter? 
 Le fichier se trouve dans /etc/apache2/ports.conf
