@@ -18,4 +18,5 @@ LogLevel debug
 /var/www/error/ : contient les pages affichées en cas d’erreur — et d’autres répertoires à découvrir par vous-même.  
 ## Pour verifier la config apache
 ```apache2ctl -S```  
+## Fichier de la page par défaut
 On trouvera le fichier qui est appeler par defaut dans `/etc/apache2/sites-enabled` mais en réalité le fichier n'est pas vraiment là dedans il a un lien dans un autre fichier pour voir ce lien on fait `ls -lath`
