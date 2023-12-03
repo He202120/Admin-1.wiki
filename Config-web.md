@@ -69,3 +69,10 @@ Listen 8080
 # Question dans le tp 
 ## Dans quel fichier est défini le port sur lequel Apache doit écouter? 
 Le fichier se trouve dans /etc/apache2/ports.conf
+## Comment savoir quels modules sont activés?  
+Le fichier se trouve dans /etc/apache2/mods-enabled
+## Qui est l'utilisateur unix utilisé par Apache, et à quel endroit est-il configuré? 
+Le fichier se trouve dans /etc/apache2/envvars et les lignes ressembles à cela
+`export APACHE_RUN_USER=www-data
+export APACHE_RUN_GROUP=www-data
+`
