@@ -17,4 +17,4 @@ LogLevel debug
 /var/www/cgi-bin/ : contient les scripts cgi  
 /var/www/error/ : contient les pages affichées en cas d’erreur — et d’autres répertoires à découvrir par vous-même.  
 ## Pour verifier la config apache
-`apache2ctl`
+```apache2ctl -S```
