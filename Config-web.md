@@ -80,3 +80,9 @@ Le fichier se trouve dans /etc/apache2/ports.conf et ressemble à cela
 ``<IfModule ssl_module>``  
 ``	Listen 443``  
 ``</IfModule>``  
+```
+<IfModule ssl_module>
+	Listen 443
+</IfModule>
+
+```
