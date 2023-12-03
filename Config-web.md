@@ -43,7 +43,7 @@ GET - protocol pour recevoir la page
 ServerName www.woodytoys.lab
 ServerAdmin martin@gmail.com
 
-DocumentRoot /home/user/html
+DocumentRoot /var/www/html/ #permet d'enlever /index.html dans links http://www.woodytoys.lab/index.html
 
 <Directory />
     Options FollowSymLinks
