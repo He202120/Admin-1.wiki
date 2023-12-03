@@ -64,3 +64,5 @@ Listen 8080
 # Configurations additionnelles pour les virtual hosts, si nécessaire
 # IncludeOptional sites-enabled/*.conf
 ```
+## Pour lancer la config
+`apache2ctl start`
