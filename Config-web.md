@@ -41,7 +41,7 @@ GET - protocol pour recevoir la page
 
 # Global configuration
 ServerName www.woodytoys.lab
-ServerAdmin votreadresse@email.com
+ServerAdmin martin@gmail.com
 
 DocumentRoot /home/user/html
 
