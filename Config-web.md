@@ -12,3 +12,7 @@ LogFormat "%h %l %u %t \"%r\" %>s %O \"%{Referer}i\" \"%{User-Agent}i\"" combine
 CustomLog /var/log/apache2/access.log combined
 LogLevel debug
 ```
+## Quelque fichier important
+/var/www/html/ : contient les pages du site par défaut  
+/var/www/cgi-bin/ : contient les scripts cgi  
+/var/www/error/ : contient les pages affichées en cas d’erreur — et d’autres répertoires à découvrir par vous-même.  
