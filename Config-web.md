@@ -21,3 +21,5 @@ LogLevel debug
 ## Fichier de la page active par défaut
 On trouvera le fichier qui est appeler par defaut dans `/etc/apache2/sites-enabled` mais en réalité le fichier n'est pas vraiment là dedans il a un lien dans un autre fichier pour voir ce lien on fait `ls -lath`.  
 Il existe en réalité deux fichiers pour stocker les sites l'un stock les sites actif et l'autre les sites disponnible
+## Gestion des erreurs
+On va retrouver les erreurs dans `/var/log/apache2`
