@@ -1,5 +1,6 @@
 # Situation 1
 ## Collecte des symptômes
+### Premier outil 
 En premier je vais tester la connexion du client en faisant un ping sur le poste du client d'abord sur 8.8.8.8 (addr de google) et ensuite sur "www.google.com".  
   
 Pour le 8.8.8.8:  
