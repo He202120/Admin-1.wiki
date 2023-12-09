@@ -16,4 +16,10 @@ Pour le 8.8.8.8:
 Pour le "www.google.com":  
 ![image](https://github.com/He202120/Admin-1/assets/92528729/f59fd2b8-42a4-4424-96ab-027f62404d20)  
   
-J'en deduis que le problème vient probablement du DNS étant donné que la résolution du nom de domaine n'est pas passée.
+J'en deduis que le problème vient probablement du DNS étant donné que la résolution du nom de domaine n'est pas passée. Je me dirige donc sur le serveur du resolver et je fais là aussi un ping pour voir si celui-ci à accès à internet voila ce que cela donne.  
+  
+Pour le 8.8.8.8:  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/6f28a8e3-ff42-4403-b6e9-61cc1b7659eb)  
+Pour le "www.google.com":  
+
