@@ -1,6 +1,12 @@
 # Situation 1
 ## Collecte des symptômes
-### Premier outil 
+### Premier outil
+Je vais d'abord effectuer un ip addr sur le poste du client pour bien vérifier que celui-ci possède une addresse ip  
+![image](https://github.com/He202120/Admin-1/assets/92528729/efe7b64e-eddb-4102-a1ab-25145e3da99c)  
+  
+Il en possède bien une donc le dhcp n'est pas la cause du problème.
+
+
 En premier je vais tester la connexion du client en faisant un ping sur le poste du client d'abord sur 8.8.8.8 (addr de google) et ensuite sur "www.google.com".  
   
 Pour le 8.8.8.8:  
