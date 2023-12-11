@@ -5,11 +5,11 @@ Je vais d'abord effectuer un ip addr sur le poste du client pour bien vérifier 
 
 ![image](https://github.com/He202120/Admin-1/assets/92528729/efe7b64e-eddb-4102-a1ab-25145e3da99c)  
   
-Il en possède bien une donc le dhcp n'est pas la cause du problème.
+Il en possède bien une donc cela n'est pas la cause du problème.
 
 ### Second outil
 
-En premier je vais tester la connexion du client en faisant un ping sur le poste du client d'abord sur 8.8.8.8 (addr de google) et ensuite sur "www.google.com".  
+En premier je vais tester la connexion du client en faisant un ping sur le poste du client d'abord sur 8.8.8.8 (addr de google) et ensuite sur "www.google.com" pour tester si la résolution du nom de domaine du resolveur fonctionne.  
   
 Pour le 8.8.8.8:  
 ![image](https://github.com/He202120/Admin-1/assets/92528729/f600fa65-7aed-4369-9faf-a40ac4baa436)  
