@@ -53,11 +53,11 @@ Nous allons donc maintenant tester notre solution en retournant sur le client po
 
 ![image](https://github.com/He202120/Admin-1/assets/92528729/f16e8b53-ff4c-43d2-88a5-7dfe4f897f27)
 
-Le problème a bien été réglé pour être sûr nous pouvons aussi tester avec un dig sur www.google.com  
+Le problème a bien été réglé pour être sûr nous pouvons aussi tester avec un dig sur www.google.com ainsi qu'une analyse wireshark entre le switch et le resolveur.   
 
-![image](https://github.com/He202120/Admin-1/assets/92528729/6a7c1011-2b8b-4df8-b51e-cd9541d5fef1)  
+![image](https://github.com/He202120/Admin-1/assets/92528729/9f45e1d8-f60b-450a-b231-879d2d0ff61e)
 
-Nous confirmons donc que le problème a été résolu.
+Nous confirmons donc que le problème a été résolu et nous pouvons voir dans la trace wireshark que le client parvient bien à communiquer avec le DNS.
 
 
 
