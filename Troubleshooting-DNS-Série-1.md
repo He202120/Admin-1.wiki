@@ -22,4 +22,4 @@ Pour le 8.8.8.8:
 
 ![image](https://github.com/He202120/Admin-1/assets/92528729/6f28a8e3-ff42-4403-b6e9-61cc1b7659eb)  
 Pour le "www.google.com":  
-![image](https://github.com/He202120/Admin-1/assets/92528729/c6452cf0-74cc-45b4-af84-d24740cd177d) 
+![image](https://github.com/He202120/Admin-1/assets/92528729/927a8416-44c1-4baf-9742-1d9dce2b1932) 
