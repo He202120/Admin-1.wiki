@@ -142,7 +142,14 @@ Rendons-nous maintenant de la fichier zone qui s'occupe de la zone "formation.la
 
 Nous allons essayer de faire un ping du poste client vers "www.formation.lab" tout en utilisant wireshark entre le switch et le resolveur. Nous pouvons voir cette fois que le ping fonctionne et que les packets trames wireshark ne possèdent pas d'erreur. Et que lorsque le client (192.168.0.10) demande l'ip de "www.formation.lab" le resolveur (192.168.0.1) lui renvoie "192.168.0.4" ce correspond à l'ip du www configurer dans le fichier zone de formation.lab .
 
-![image](https://github.com/He202120/Admin-1/assets/92528729/9d8cad71-7b5a-45f2-bd5e-8604f5bae746)
+![image](https://github.com/He202120/Admin-1/assets/92528729/9d8cad71-7b5a-45f2-bd5e-8604f5bae746)  
+
+Nous pouvons aussi vérifier si le reverse fonctionne depuis le poste client avec un nslookup [ip du serveur www.formation.lab] ou dig -x [ip du serveur www.formation.lab].  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/eba44256-d24b-4ded-9d7b-3ec30e50955c)
+
+
+
 
 
 
