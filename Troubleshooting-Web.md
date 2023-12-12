@@ -30,7 +30,21 @@ On voit bien qu'après l'utilisation de la commande links aucune page n'est trou
 
 ### Troisieme outil
 
-Une chose important est de vérifier les ports qui sont a l'écoutent sur le serveur web. Nous pouvons observer que dans la trace ci-dessus que le port utilisé est le port 80 
+Une chose important est de vérifier les ports qui sont a l'écoutent sur le serveur web. Nous pouvons observer que dans la trace ci-dessus que le port utilisé par le serveur www (par apache) est le port 80 pourtant lorsque nous faisons un netstat -nltpu sur le serveur www nous pouvons voir que le processus d'apache écoute sur le 8080.  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/74bd545e-84e4-4e14-b5f5-9ca76bdc34fa)
+
+Nous avons vu au cours qu'il existe un fichier venant de la configuration d'apache permettant de modifier les ports d'écoute. Ce fichier s'appelle ports.conf et ce bien là dedans que le serveur ecoute sur le porte 80. Donc le problème
+vient de ça.  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/bab4a5ba-761d-4657-9a6b-dd641d79c52e)  
+
+## Description du problème
+
+
+
+
+
 
 
 
