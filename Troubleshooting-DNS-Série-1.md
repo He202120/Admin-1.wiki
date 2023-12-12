@@ -95,7 +95,12 @@ Nous pouvons donc maintenant relancer le resolveur et faire un ping et un dig su
 
 ![image](https://github.com/He202120/Admin-1/assets/92528729/b2bb5d82-12ce-4bbf-8a57-7016245f86aa)
 
-Nous obsrvons sur la trace wireshark que lors du ping vers "www.formation.lab" le resolveur (source:192.168.0.1) nous renvoit bien vers le SOA (destination:192.168.0.2) et que la resolution du nom de domaine s'effectue. Pour ce qui est du dig nous observons que le resolveur nous renvoit l'ip de "www.formation.lab" comme étant "192.168.0.4".
+Nous obsrvons sur la trace wireshark que lors du ping vers "www.formation.lab" le resolveur (source:192.168.0.1) nous renvoit bien vers le SOA (destination:192.168.0.2) et que la resolution du nom de domaine s'effectue. Pour ce qui est du dig nous observons que le resolveur nous renvoit l'ip de "www.formation.lab" comme étant "192.168.0.4".  
+
+Nous pouvons aussi tester le reverse avec la commande dig -x [ip de la zone formation.lab.] et donne ceci.  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/206675b6-9631-4812-87a8-be8edc21420d)
+
 
 
 
