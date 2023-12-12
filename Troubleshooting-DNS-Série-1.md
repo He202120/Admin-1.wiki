@@ -140,6 +140,9 @@ Rendons-nous maintenant de la fichier zone qui s'occupe de la zone "formation.la
 
 ![image](https://github.com/He202120/Admin-1/assets/92528729/b77e79b2-79a1-4495-8496-09245e8e5ad8)
 
+Nous allons essayer de faire un ping du poste client vers "www.formation.lab" tout en utilisant wireshark entre le switch et le resolveur. Nous pouvons voir cette fois que le ping fonctionne et que les packets trames wireshark ne possèdent pas d'erreur. Et que lorsque le client (192.168.0.10) demande l'ip de "www.formation.lab" le resolveur (192.168.0.1) lui renvoie "192.168.0.4" ce correspond à l'ip du www configurer dans le fichier zone de formation.lab .
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/9d8cad71-7b5a-45f2-bd5e-8604f5bae746)
 
 
 
