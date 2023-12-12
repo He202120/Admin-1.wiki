@@ -33,7 +33,35 @@ Nous pouvons tester maintenant de faire la même chose mais en précisant l'ip d
 
 ![image](https://github.com/He202120/Admin-1/assets/92528729/b09397a7-5c51-4ecb-94f0-3b3271e4be2a)  
 
-Parfait nous voyons donc que le résolveur le problème ne vient pas du résolveur mais de la connexion entre le client et le résolveur sachant que l'ip qui  a été attribué au client est via le dhcp nous allons voir si le dhcp précise bien au client l'ip du DNS. ( avoir "option domain-name-servers [ip du resolver]).
+## Description du problème
+
+Parfait nous voyons donc que le problème ne vient pas du résolveur étant donné que dans notre analyse nous voyons bien que le résolveur parvient à faire la résolution de nom de domaine lorsque l'on précise l'ip du résolveur au client. Le problème vient donc de la connexion entre le client et le résolveur sachant que l'ip qui a été attribué au client par le dhcp nous allons voir la configuration du DHCP.  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/231e353b-9b5a-4729-a976-773e1cebbba7)  
+
+## Résolution du problème
+
+On peut voir qu'il manque l'option "option domain-name-servers [ip du resolver];)" à la config nous allons donc le rajouter pour voir si cela fonctionne.  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/c918a71d-2697-47c4-a663-49e162bbfc99)  
+
+Nous lançons le DHCP à l'aide de la commande dhcpd -cf /etc/dhcp/dhcpd.conf et faisons un ps -A pour vérifier que le processus du DHCP tourne bien  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/721991a1-c87a-47fb-9aca-d9d56bdc10c4)
+
+Nous allons donc maintenant tester notre solution en retournant sur le client pour tester un ping vers "www.google.com"  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/f16e8b53-ff4c-43d2-88a5-7dfe4f897f27)
+
+Le problème a bien été réglé pour être sûr nous pouvons aussi tester avec un dig sur www.google.com  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/6a7c1011-2b8b-4df8-b51e-cd9541d5fef1)  
+
+Nous confirmons donc que le problème a été résolu.
+
+
+
+
 
 
 
