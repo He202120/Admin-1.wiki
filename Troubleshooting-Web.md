@@ -61,6 +61,14 @@ Et voici le résultat de cette requête
 
 ![image](https://github.com/He202120/Admin-1/assets/92528729/2a865ab0-1fd5-403d-a5db-a4ae740433e7)  
 
+Petite capture wireshark entre le switch et le serveur www  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/6819a21e-45d5-4d0d-98db-ec7424acac18)  
+
+Nous voyons bien que l'html a été envoyé avec un code 200 qui signifie ok  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/0f220732-8730-4fe0-b603-aa310fad7e18)
+
 Le problème a donc été résolu.
 
 
