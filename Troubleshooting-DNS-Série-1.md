@@ -60,6 +60,27 @@ Le problème a bien été réglé pour être sûr nous pouvons aussi tester avec
 Nous confirmons donc que le problème a été résolu et nous pouvons voir dans la trace wireshark que le client parvient bien à communiquer avec le DNS.
 
 # Situation 2 
+## Collecte des symptômes
+### Premier outil
+
+Tout d'abord, nous avons fait un ping vers "www.google.com" sur le poste du client et voyons que ça marche sans problème.  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/d74b6b81-5409-4d7e-b7bc-3b9100224236)  
+
+Nous allons donc essayer de ping "www.formation.lab" et nous voyons que cela ne marche pas et qu'il n'y a aucune requête DNS qui s'affiche sur la capture wireshark entre le switch et le SOA. Mais nous pouvons voir que les requêtes arrivent bien au resolver car les logs du résolveur renvoient des informations sur "www.formation.lab.  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/51a2c757-c68e-4c0f-b7fa-080e3b3ce5ea)  
+
+Comme pour la situation 1 nous allons maitenant faire un dig vers "www.formation.lab" mais en précisant l'ip du SOA sachant que nous sommes dans les mêmes condition que l'étape du dessus.  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/f2beaa3f-4d22-4c22-b613-d034060b3abb)  
+  
+Nous voyons bien que le SOA parvient à nous renvoyer l'ip de "www.formation.lab"  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/912cd2fd-692c-4959-9a85-386724e3197c)
+
+
+
 
 
 
