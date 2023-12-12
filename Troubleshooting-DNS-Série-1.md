@@ -77,7 +77,34 @@ Comme pour la situation 1 nous allons maitenant faire un dig vers "www.formation
   
 Nous voyons bien que le SOA parvient à nous renvoyer l'ip de "www.formation.lab"  
 
-![image](https://github.com/He202120/Admin-1/assets/92528729/912cd2fd-692c-4959-9a85-386724e3197c)
+![image](https://github.com/He202120/Admin-1/assets/92528729/912cd2fd-692c-4959-9a85-386724e3197c)  
+
+## Description du problème
+
+Nous pouvons en déduire étant donné que le problème ne vient pas du SOA car il peut nous renvoyer l'ip de "www.formation.lab" lorsque nous précisons son ip lors du dig, nos soupçons se penchent donc sur le resolveur qui ne nous renvoit pas vers le SOA lors que nous lui demandons des informations sur la zone "formation.lab.". Nous allons donc analyser le fichier de configuration du resolveur.  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/13d7fc5b-f6ab-4d81-92e6-4cf287caa8cd)
+
+## Résolution du problème
+
+Nous voyons que dans le fichier de configuration du resolveur qu'il y a aucune configuration pour la zone "formation.lab." ce qui explique que lorsque l'on dig "www.formation.lab" du client rien n'arrive car le resolveur doit normalement posséder une configuration pour la zone "formation.lab." de type forward ainsi que pour sa zone reverse "0.168.192.in-addr.arpa". Il faut indiquer au résolveur qu'il peut forwarder les requêtes concernant cette zone au serveur SOA, nous allons donc rajouter cela à la configuration.  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/7398f397-694a-438e-9a9d-9ccb94ddd9eb)  
+
+Nous pouvons donc maintenant relancer le resolveur et faire un ping et un dig sur "www.formation.lab" depuis le poste client tout en capturant une trace wireshark entre le switch et le SOA.  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/b2bb5d82-12ce-4bbf-8a57-7016245f86aa)
+
+Nous obsrvons sur la trace wireshark que lors du ping vers "www.formation.lab" le resolveur (source:192.168.0.1) nous renvoit bien vers le SOA (destination:192.168.0.2) et que la resolution du nom de domaine s'effectue. Pour ce qui est du dig nous observons que le resolveur nous renvoit l'ip de "www.formation.lab" comme étant "192.168.0.4".
+
+
+
+
+
+
+
+
+
 
 
 
