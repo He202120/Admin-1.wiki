@@ -30,7 +30,7 @@ On voit bien qu'après l'utilisation de la commande links aucune page n'est trou
 
 ### Troisieme outil
 
-Une chose important est de vérifier les ports qui sont a l'écoutent sur le serveur web. Nous pouvons observer que dans la trace ci-dessus que le port utilisé par le serveur www (par apache) est le port 80 pourtant lorsque nous faisons un netstat -nltpu sur le serveur www nous pouvons voir que le processus d'apache écoute sur le 8080.  
+Une chose important est de vérifier les ports qui sont a l'écoutent sur le serveur web. Nous pouvons observer que dans la trace ci-dessus que le port utilisé par le serveur www (par apache) est le port 80 pourtant lorsque nous faisons un netstat -nltpu sur le serveur www nous pouvons voir que le processus d'apache écoute sur le 8080 (le problème peut venir de là).  
 
 ![image](https://github.com/He202120/Admin-1/assets/92528729/74bd545e-84e4-4e14-b5f5-9ca76bdc34fa)
 
@@ -40,6 +40,31 @@ vient de ça.
 ![image](https://github.com/He202120/Admin-1/assets/92528729/bab4a5ba-761d-4657-9a6b-dd641d79c52e)  
 
 ## Description du problème
+
+Comme nous venons de voir les ports sont très important dans la configuration de base étant donnée que links (sans précision sur un port) fonction normalement sur le port 80 (pour http) ce qui dans notre cas nous pose problème étant donné que le client ne précise pas le port sur le quel il veut que sa commande requête links fonction. Etant donné que le processus apache2 ecoute sur le 8080 techniquement si nous précisons le port dans la requête links cela devrait fonctionner testons cela.
+
+## Proposition de solution
+
+Voici le test avec la links sur le poste du directeur en précisant le port 8080  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/0494bb87-a8f1-4656-a9e4-09f29c391f81)  
+
+Et voici le résultat de cette requête  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/b3d323e7-4d70-48bf-a8dd-a9116aba3602)  
+
+Nous voyons donc que cela fonctionne et que pour rétablir le site accèssible directement avec "http://www.formation.lab" nous devons juste modifier le port dans le fichier de configuration du service apache2 (apache2.conf) pour le mettre à l'écoute sur le port 80. Testons cela.  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/ea39bbe3-3a27-4f82-a53a-2f860234df59)  
+
+Et voici le résultat de cette requête  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/2a865ab0-1fd5-403d-a5db-a4ae740433e7)  
+
+Le problème a donc été résolu.
+
+
+
 
 
 
