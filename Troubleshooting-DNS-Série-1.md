@@ -138,7 +138,9 @@ D'abord analysons la configuration de la zone "formation.lab." dans le named.con
 
 Rendons-nous maintenant de la fichier zone qui s'occupe de la zone "formation.lab.". Et là bingo nous pouvons voir dans le fichier le nom du serveur qui fait autorité (ligne : "@ IN SOA soa.formation.lab vvds.ephec.be." ) n'est pas un FQDN ainsi que pour le nom du serveur de nom qui s'occupe de la zone (ligne: "@ IN NS soa.formation.lab") les deux devraient être "soa.formation.lab." et non "soa.formation.lab". Changeons cela et testons la configuration  
 
-![image](https://github.com/He202120/Admin-1/assets/92528729/8046d453-1b4a-4a76-8d95-724d1f44c32b)
+![image](https://github.com/He202120/Admin-1/assets/92528729/b77e79b2-79a1-4495-8496-09245e8e5ad8)
+
+
 
 
 
