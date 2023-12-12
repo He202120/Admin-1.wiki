@@ -29,7 +29,7 @@ Maitenant que nous pensons que le problème vient que le client ne sait pas comm
  
 ![image](https://github.com/He202120/Admin-1/assets/92528729/00e0cef5-310d-460f-a76f-13b66f2aef58)  
 
-Nous pouvons tester maintenant de faire la même chose mais en précisant l'ip du résolveur lors du dig  
+Nous pouvons tester maintenant de faire la même chose mais en précisant l'ip du résolveur lors du dig (dig @192.168.0.1 www.google.com)
 
 ![image](https://github.com/He202120/Admin-1/assets/92528729/b09397a7-5c51-4ecb-94f0-3b3271e4be2a)  
 
