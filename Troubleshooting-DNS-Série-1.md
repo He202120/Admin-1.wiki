@@ -23,4 +23,22 @@ Pour le 8.8.8.8:
 ![image](https://github.com/He202120/Admin-1/assets/92528729/6f28a8e3-ff42-4403-b6e9-61cc1b7659eb)  
 Pour le "www.google.com":  
  
-![image](https://github.com/He202120/Admin-1/assets/92528729/927a8416-44c1-4baf-9742-1d9dce2b1932) 
+![image](https://github.com/He202120/Admin-1/assets/92528729/927a8416-44c1-4baf-9742-1d9dce2b1932)   
+
+Maitenant que nous pensons que le problème vient que le client ne sait pas communiquer avec le resolver lançons une trace wireshark entre le switch et le resolver pour voir si lorsque le client dig sur www.google.com ou ping www.google.com la requête est bien envoyé au resolveur. Testons cela.  
+ 
+![image](https://github.com/He202120/Admin-1/assets/92528729/00e0cef5-310d-460f-a76f-13b66f2aef58)  
+
+Nous pouvons tester maintenant de faire la même chose mais en précisant l'ip du résolveur lors du dig  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/b09397a7-5c51-4ecb-94f0-3b3271e4be2a)  
+
+Parfait nous voyons donc que le résolveur le problème ne vient pas du résolveur mais de la connexion entre le client et le résolveur sachant que l'ip qui  a été attribué au client est via le dhcp nous allons voir si le dhcp précise bien au client l'ip du DNS. ( avoir "option domain-name-servers [ip du resolver]).
+
+
+
+
+
+
+
+
