@@ -101,6 +101,11 @@ Nous pouvons aussi tester le reverse avec la commande dig -x [ip de www.formatio
 
 ![image](https://github.com/He202120/Admin-1/assets/92528729/206675b6-9631-4812-87a8-be8edc21420d)
 
+# Situation 3
+## Collecte des symptômes
+### Premier outil
+
+
 
 
 
