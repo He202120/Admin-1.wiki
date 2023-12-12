@@ -124,7 +124,21 @@ Nous allons ensuite analyser les requêtes entre le resolveur et le SOA en filtr
 
 ![image](https://github.com/He202120/Admin-1/assets/92528729/df99df92-1b06-473c-8026-90e614f0eb21)
 
+## Description du problème
 
+Au vu des erreurs que nous avons obtenu lors de l'analyse des packets envoyé au resolveur et ensuite au SOA après un ping sur "www.formation.lab" nous pouvons déduire que l'erreur provient du SOA comme spécifié par wireshark lors qu'il essaye d'obtenir l'ip de "www.formation.lab" au près du SOA. Pour résoudre ce problème dirigeons-nous vers le fichier de configuration du SOA.  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/efe22dc5-bc35-4de6-8a42-87d2e84a40ca)
+
+## Résolution du problème
+
+D'abord analysons la configuration de la zone "formation.lab." dans le named.conf du SOA, le problème n'a pas l'air de venir de là paramètre renseignés sont correctes.  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/cd1a0d38-77bd-4b21-8dbb-6b06bff9b7a0)
+
+Rendons-nous maintenant de la fichier zone qui s'occupe de la zone "formation.lab.". Et là bingo nous pouvons voir dans le fichier le nom du serveur qui fait autorité (ligne : "@ IN SOA soa.formation.lab vvds.ephec.be." ) n'est pas un FQDN ainsi que pour le nom du serveur de nom qui s'occupe de la zone (ligne: "@ IN NS soa.formation.lab") les deux devraient être "soa.formation.lab." et non "soa.formation.lab". Changeons cela et testons la configuration  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/8046d453-1b4a-4a76-8d95-724d1f44c32b)
 
 
 
