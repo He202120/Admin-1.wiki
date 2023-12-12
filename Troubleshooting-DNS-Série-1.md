@@ -59,7 +59,7 @@ Le problème a bien été réglé pour être sûr nous pouvons aussi tester avec
 
 Nous confirmons donc que le problème a été résolu et nous pouvons voir dans la trace wireshark que le client parvient bien à communiquer avec le DNS.
 
-
+# Situation 2 
 
 
 
