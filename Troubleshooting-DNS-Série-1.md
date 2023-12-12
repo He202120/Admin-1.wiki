@@ -105,6 +105,26 @@ Nous pouvons aussi tester le reverse avec la commande dig -x [ip de www.formatio
 ## Collecte des symptômes
 ### Premier outil
 
+Comme pour toutes les situations nous allons d'abord tester la resolution d'un nom de domaine du resolveur avec la commande ping "www.google.com".  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/a178688c-fea4-44d9-b418-466b26ae1bfe)
+
+Ensuite nous allons tester la connexion avec le SOA avec un ping sur "www.formation.lab" tout en capturant écoutant entre le switch et le resolveur pour  voir ce qui se passe. Nous allons aussi garder les log du serveur du resolveur pour voir ce qui s'y passe.  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/27bd3575-10ed-4115-9285-8f83fc0c924c)
+
+Comme nous pouvons voir sur les logs du resolveur nous avons des query failed mais penchons nous sur la trace wireshark qui est beaucoup plus explicite.
+D'abord trouvons les différents acteurs de cette trames, l'ip 192.168.0.10 correspond à notre poste client, l'ip 192.168.0.1 correspond à notre serveur resolveur et l'ip 192.168.0.2 correspond à notre serveur SOA.  
+
+Dans les 4 premiers packets nous pouvons voir différentes requêtes entre le poste client et le resolveur voir ci-dessous. Nous observons dans les 2 premiers packets que le client demande au serveur l'ip de "www.formation.lab" et que dans les 2 packets suivant le resolveur repond qu'il n'y a pas de nom de domaine correspond à "www.formation.lab" dans le SOA donc notre premier suspect est un problème dans le SOA.  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/55bc06ac-841a-49ec-941f-9d0e7e0c6ba0)  
+
+Nous allons ensuite analyser les requêtes entre le resolveur et le SOA en filtrant le flux UDP de la requete de type A du resolveur voir ci-dessous. Nous pouvons voir que dans la première trame le resolveur demande l'ip de "www.formation.formation.lab" au SOA, dans la deuxième trame nous pouvons voir la reponse du SOA au resolveur et nous pouvons voir un Server failure de type A pour "www.formation.formation.lab". Nous pouvons observer qu'il y a déjà un problème dans le nom de domaine "www.formation.formation.lab" alors que nous avons demandé pour "www.formation.lab".  
+
+![image](https://github.com/He202120/Admin-1/assets/92528729/df99df92-1b06-473c-8026-90e614f0eb21)
+
+
 
 
 
