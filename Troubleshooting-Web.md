@@ -2,7 +2,7 @@
 ## Collecte des symptômes
 ### Premier outil
 
-La première chose à faire est vérifier si le poste du directeur est capable de communique avec le serveur web, nous allons donc essayer de ping "www.formation.lab" et de faire  un dig "www.formation.lab" pour vérifier que l'addresse renvoyée est bien celle du serveur wwww .  
+La première chose à faire est vérifier si le poste du directeur est capable de communique avec le serveur web, nous allons donc essayer de ping "www.formation.lab" et de faire  un dig "www.formation.lab" pour vérifier que l'addresse renvoyée est bien celle du serveur www .  
 
 test du ping sur "www.formation.lab"  
 
